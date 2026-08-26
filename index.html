@@ -1,0 +1,1124 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anthony Burger | La mejor comida rápida de Manabí</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Anthony Burger - La mejor comida rápida de Manabí. Hamburguesas premium, clásicas, venezolanas, alitas y más. De 13:00 a 22:00">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="styles.css">
+
+    <style>
+        .marquee-wrapper {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            padding: 2rem 0;
+            /* Fade effect on edges */
+            -webkit-mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+            mask-image: linear-gradient(to right, transparent, black 10%, black 90%, transparent);
+        }
+        .marquee {
+            display: flex;
+            width: fit-content;
+            animation: scroll 40s linear infinite;
+        }
+        .marquee:hover {
+            animation-play-state: paused;
+        }
+        .marquee-content {
+            display: flex;
+            gap: 2rem;
+            padding: 0 1rem;
+        }
+        .opinion-img {
+            max-width: 400px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+            transition: transform 0.3s ease;
+            object-fit: contain;
+        }
+        .opinion-img:hover {
+            transform: scale(1.05);
+            z-index: 10;
+        }
+
+        @keyframes scroll {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+        /* Fix opacity on menu cards */
+        .menu-card { opacity: 1 !important; visibility: visible !important; }
+    </style>
+
+<style>
+.btn-whatsapp-catalog {
+    transition: all 0.3s ease;
+}
+.btn-whatsapp-catalog:hover {
+    box-shadow: 0 0 20px 2px rgba(37, 211, 102, 0.6);
+    border-color: #25D366;
+    color: #fff;
+}
+</style>
+</head>
+
+<body>
+    
+    <!-- Navbar -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <img src="assets/logo.jpg" alt="Anthony Burger Logo" class="nav-logo-img">
+                <div class="anthony-logo-container" style="font-size: 0.95rem;">
+                    <div class="anthony-word"><div class="logo-a" style="display:inline-block;position:relative;color:inherit;text-shadow:inherit;">A<i class="fa-solid fa-star logo-star"></i></div>NTHONY</div>
+                    <div class="burguer-word">BURGUER</div>
+                </div>
+                <span id="nav-status-badge" style="font-size: 0.8rem; padding: 4px 10px; border-radius: 12px; margin-left: 10px; font-weight: 600; letter-spacing: 0.5px; transition: 0.3s;"></span>
+            </a>
+            
+            <div class="nav-links">
+                <a href="#hero">Inicio</a>
+                <a href="#menu">Menú</a>
+                <a href="#sucursales">Sucursales</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#galeria">Galería</a>
+                <a href="#resenas">Reseñas</a>
+            </div>
+            
+            <a href="javascript:openWhatsAppCatalog()" class="btn-whatsapp">
+                <i class="fa-brands fa-whatsapp"></i> Pedir por WhatsApp
+            </a>
+            
+            <button class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <div class="rating-badge">
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star"></i>
+                    <i class="fa-solid fa-star-half-stroke"></i>
+                    <span>4.8 (38 opiniones en Google)</span>
+                </div>
+                <h1 class="hero-title">
+                    <div class="anthony-logo-container" style="font-size: 2.2rem; margin-bottom: 0.2em;">
+                        <div class="anthony-word"><div class="logo-a" style="display:inline-block;position:relative;color:inherit;">A<i class="fa-solid fa-star logo-star"></i></div>NTHONY</div>
+                        <div class="burguer-word">BURGUER</div>
+                    </div>
+                    <br>La mejor comida rápida de <span>Manabí</span>
+                </h1>
+                <p class="hero-subtitle">Descubre el auténtico sabor en Portoviejo y Manta. Estamos listos para satisfacer todos tus antojos con la mejor calidad y servicio.</p>
+                <div class="hero-buttons">
+                    
+                    <a href="javascript:openWhatsAppCatalog()" class="btn btn-secondary btn-whatsapp-catalog">Cat&aacute;logo completo Whatsapp</a>
+                </div>
+            </div>
+            <div class="hero-image-wrapper">
+                <div class="hero-image-glow"></div>
+                <img src="assets/logo.jpg" alt="Logo Anthony Burger" class="hero-burger-img" style="border-radius: 50%; box-shadow: var(--neon-glow); border: 4px solid var(--primary);">
+            </div>
+        </div>
+    </header>
+
+    
+        <!-- Menú Section -->
+    <section class="menu" id="menu">
+        <div class="section-header">
+            <h2 class="section-title">Los mas <span>pedidos</span></h2>
+            <p class="section-subtitle">Haz clic en cualquier producto para personalizarlo y añadirlo a tu carrito.</p>
+        </div>
+
+        <div class="menu-container">
+            
+            <!-- Hamburguesas Premium -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-crown"></i> Hamburguesas Premium</h3>
+                <p class="category-note" style="color:var(--text-muted); font-size:0.85rem; margin-top:-10px; margin-bottom:15px;">(Incluye papas fritas)</p>
+                <div class="menu-grid">
+                    <div class="menu-card" onclick="changeQty('Americana', 9.50, 1, event)" style="cursor:pointer">
+                        <div style="position:relative">
+                            <img src="assets/Americana.png" alt="Americana" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Americana', 9.50, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Americana" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Americana', 9.50, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Americana</h4>
+                            <p class="price">$9.50</p>
+                        </div>
+                        <p class="menu-item-desc">Doble carne 1/2 libra, doble queso cheddar, pepinillo, tocino, cebolla caramelizada, lechuga, tomate y salsa de la casa</p>
+                    </div>
+
+                    <div class="menu-card" onclick="changeQty('Atómica', 9.99, 1, event)" style="cursor:pointer">
+                        <div style="position:relative">
+                            <img src="assets/Atomica.png" alt="Atómica" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Atómica', 9.99, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Atómica" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Atómica', 9.99, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Atómica</h4>
+                            <p class="price">$9.99</p>
+                        </div>
+                        <p class="menu-item-desc">Doble carne 3/4 libra BBQ, doble queso cheddar, doble tocino, peperoni, cebolla caramelizada, salsa de la casa</p>
+                    </div>
+
+                    <div class="menu-card" onclick="changeQty('Tropical Dely de Carne', 5.75, 1, event)" style="cursor:pointer">
+                        <div style="position:relative">
+                            <img src="assets/Hamburguesa Tropical Deli.png" alt="Tropical Dely" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Tropical Dely de Carne', 5.75, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Tropical Dely de Carne" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Tropical Dely de Carne', 5.75, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Tropical Dely de Carne</h4>
+                            <p class="price">$5.75</p>
+                        </div>
+                        <p class="menu-item-desc">Pan, maduro, carne, huevo, queso blanco a la plancha, lechuga, tomate, salsa de la casa</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Otros Favoritos -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-star"></i> Otros Favoritos</h3>
+                <div class="menu-grid">
+                    <div class="menu-card" onclick="changeQty('10 Alitas + Papas', 12.25, 1, event)" style="cursor:pointer">
+                        <div style="position:relative">
+                            <img src="assets/10 alitas mas papas.png" alt="10 Alitas" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('10 Alitas + Papas', 12.25, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="10 Alitas + Papas" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('10 Alitas + Papas', 12.25, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>10 Alitas + Papas</h4>
+                            <p class="price">$12.25</p>
+                        </div>
+                        <p class="menu-item-desc">10 alitas, papas, aderezos: mostaza miel, bbq, búfalo picante, parmesano, piña, maracuyá.</p>
+                    </div>
+                    <div class="menu-card" onclick="changeQty('Mixto 3 Quesos', 11.15, 1, event)" style="cursor:pointer">
+                        <div style="position:relative">
+                            <img src="assets/Mixto 3 quesos.png" alt="Mixto 3 Quesos" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Mixto 3 Quesos', 11.15, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Mixto 3 Quesos" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Mixto 3 Quesos', 11.15, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Mixto 3 Quesos</h4>
+                            <p class="price">$11.15</p>
+                        </div>
+                        <p class="menu-item-desc">Pan de molde, queso mozarella, carne, huevo, pollo, jamón, tocino, queso a la plancha, papas.</p>
+                    </div>
+                    
+                    <div class="menu-card" onclick="changeQty('Especial De Carne', 9.50, 1, event)" style="cursor:pointer">
+                        <div style="position:relative">
+                            <img src="assets/especial de carne.png" alt="Especial de Carne" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Especial De Carne', 9.50, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Especial De Carne" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Especial De Carne', 9.50, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Especial De Carne</h4>
+                            <p class="price">$9.50</p>
+                        </div>
+                        <p class="menu-item-desc">Carne, huevo, jamón, queso amarillo, tocino, lechuga, tomate, papas, queso blanco.</p>
+                    </div>
+                </div>
+            </div>
+            
+                                    <!-- Papipollo y Salchipapa -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-fire"></i> Papipollo y Salchipapa</h3>
+                <div class="menu-grid">
+                    <div class="menu-card" onclick="changeQty('Papipollo', 6.99, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Papipollo.png" alt="Papipollo" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Papipollo', 6.99, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Papipollo" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Papipollo', 6.99, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Papipollo</h4><p class="price">$6.99</p></div>
+                        <p class="menu-item-desc">Papas fritas, salsa de tomate, mayonesa, pollo a la plancha, huevo, salchicha, jam&oacute;n y queso.</p>
+                    </div>
+                    <div class="menu-card" onclick="changeQty('Salchipapa tradicional grande', 3.75, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Salchipapa tradicional grande.png" alt="Salchipapa grande" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Salchipapa tradicional grande', 3.75, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Salchipapa tradicional grande" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Salchipapa tradicional grande', 3.75, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Salchipapa tradicional grande</h4><p class="price">$3.75</p></div>
+                        <p class="menu-item-desc">Papas fritas, salsa de tomate, mayonesa, salchicha y abundante queso blanco rallado.</p>
+                    </div>
+                    <div class="menu-card" onclick="changeQty('Salchipapa pequeña', 2.75, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Salchipapa pequeña.png" alt="Salchipapa pequeña" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Salchipapa pequeña', 2.75, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Salchipapa pequeña" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Salchipapa pequeña', 2.75, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Salchipapa pequeña</h4><p class="price">$2.75</p></div>
+                        <p class="menu-item-desc">Papas fritas, salsa de tomate, mayonesa, salchicha y queso blanco rallado.</p>
+                    </div>
+
+                </div>
+            </div>
+            
+            <!-- Sandwich -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-bread-slice"></i> Sandwich</h3>
+                <div class="menu-grid">
+
+                    <div class="menu-card" onclick="changeQty('Sanduche de pollo', 5.50, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Sanduche de Pollo.png" alt="Sanduche de pollo" class="menu-item-img" onerror="this.src='assets/logo.jpg'">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Sanduche de pollo', 5.50, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Sanduche de pollo" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Sanduche de pollo', 5.50, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Sanduche de pollo</h4><p class="price">$5.50</p></div>
+                        <p class="menu-item-desc">Pan, aderezo mostaza miel, lechuga, tomate, salami, peperoni, pollo, jam&oacute;n y or&eacute;gano.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Pro Max -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-burger"></i> Pro Max</h3>
+                <div class="menu-grid">
+                    <div class="menu-card" onclick="changeQty('Combo pro max 1', 10.99, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Combo pro max 1.png" alt="Combo pro max 1" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Combo pro max 1', 10.99, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Combo pro max 1" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Combo pro max 1', 10.99, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Combo pro max 1</h4><p class="price">$10.99</p></div>
+                        <p class="menu-item-desc">El combo ideal para saciar tu hambre con el m&aacute;ximo sabor.</p>
+                    </div>
+                    <div class="menu-card" onclick="changeQty('Combo pro max 2', 12.75, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Combo pro max 2.png" alt="Combo pro max 2" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Combo pro max 2', 12.75, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Combo pro max 2" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Combo pro max 2', 12.75, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Combo pro max 2</h4><p class="price">$12.75</p></div>
+                        <p class="menu-item-desc">El combo ideal para compartir con el m&aacute;ximo sabor.</p>
+                    </div>
+                    <div class="menu-card" onclick="changeQty('Combo pro max 3', 10.99, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Combo pro max 3.png" alt="Combo pro max 3" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Combo pro max 3', 10.99, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Combo pro max 3" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Combo pro max 3', 10.99, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Combo pro max 3</h4><p class="price">$10.99</p></div>
+                        <p class="menu-item-desc">El combo ideal para saciar tu hambre con el m&aacute;ximo sabor.</p>
+                    </div>
+                    <div class="menu-card" onclick="changeQty('Combo pro max 4', 12.75, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Combo pro max 4.png" alt="Combo pro max 4" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Combo pro max 4', 12.75, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Combo pro max 4" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Combo pro max 4', 12.75, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Combo pro max 4</h4><p class="price">$12.75</p></div>
+                        <p class="menu-item-desc">El combo ideal para compartir con el m&aacute;ximo sabor.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bocados -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-cookie-bite"></i> Bocados</h3>
+                <div class="menu-grid">
+                    <div class="menu-card" onclick="changeQty('Tequeños', 3.75, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Tequeños.png" alt="Tequeños" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Tequeños', 3.75, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Tequeños" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Tequeños', 3.75, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Tequeños</h4><p class="price">$3.75</p></div>
+                        <p class="menu-item-desc">Acompa&ntilde;ados de nuestra deliciosa salsa de tocino.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Kids -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-child"></i> Kids</h3>
+                <div class="menu-grid">
+                    <div class="menu-card" onclick="changeQty('Combo Mini Kids', 5.00, 1, event)" style="cursor:pointer">
+                        <div style="position:relative"><img src="assets/Combo mini Kids.png" alt="Combo Mini Kids" class="menu-item-img">
+                        <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="changeQty('Combo Mini Kids', 5.00, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="Combo Mini Kids" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="changeQty('Combo Mini Kids', 5.00, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                        </div></div>
+                        <div class="menu-card-content"><h4>Combo Mini Kids</h4><p class="price">$5.00</p></div>
+                        <p class="menu-item-desc">La porci&oacute;n perfecta y divertida para los m&aacute;s peque&ntilde;os del hogar.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bebidas Favoritas -->
+            <div class="menu-category">
+                <h3 class="category-title"><i class="fa-solid fa-glass-water"></i> Bebidas Favoritas</h3>
+                <div class="menu-grid">
+                    <!-- Batidos -->
+                    <div class="menu-card">
+                        <div style="position:relative">
+                            <img src="assets/Batidos.png" alt="Batidos 12 Oz" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="addDrink('Batido 12 Oz', 'sabor-batido', 3.50, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="batidos-ui" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="addDrink('Batido 12 Oz', 'sabor-batido', 3.50, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Batido 12 Oz</h4>
+                            <p class="price">$3.50</p>
+                        </div>
+                        <select id="sabor-batido" onchange="updateCardQtyUI()" class="premium-select">
+                                <option value="Café">Café</option>
+                                <option value="Mora">Mora</option>
+                                <option value="Coco">Coco</option>
+                                <option value="Piña">Piña</option>
+                                <option value="Oreo">Oreo</option>
+                                <option value="Melón">Melón</option>
+                                <option value="Chocooreo">Chocooreo</option>
+                                <option value="Frutilla">Frutilla</option>
+                                <option value="Maracuyá">Maracuyá</option>
+                                <option value="Naranjilla">Naranjilla</option>
+                                <option value="Aguacate">Aguacate</option>
+                                <option value="Chocolate">Chocolate</option>
+                        </select>
+                    </div>
+
+                    <!-- Jugos -->
+                    <div class="menu-card">
+                        <div style="position:relative">
+                            <img src="assets/Jugos.jpg" alt="Jugos" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="addDrink('Jugos', 'sabor-jugo', 2.25, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="jugos-ui" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="addDrink('Jugos', 'sabor-jugo', 2.25, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Jugos</h4>
+                            <p class="price">$2.25</p>
+                        </div>
+                        <select id="sabor-jugo" onchange="updateCardQtyUI()" class="premium-select">
+                                <option value="Mora">Mora</option>
+                                <option value="Piña">Piña</option>
+                                <option value="Melón">Melón</option>
+                                <option value="Frutilla">Frutilla</option>
+                                <option value="Maracuyá">Maracuyá</option>
+                                <option value="Naranjilla">Naranjilla</option>
+                        </select>
+                    </div>
+
+                    <!-- Frozen -->
+                    <div class="menu-card">
+                        <div style="position:relative">
+                            <img src="assets/Frozen.jpeg" alt="Frozen" class="menu-item-img">
+                            <div class="qty-overlay" style="position:absolute;top:10px;right:10px;display:flex;align-items:center;background:rgba(0,0,0,0.7);padding:4px 8px;border-radius:20px;gap:8px;backdrop-filter:blur(4px);opacity:0;transition:opacity 0.2s;pointer-events:none">
+                                <button onclick="addDrink('Frozen', 'sabor-frozen', 2.25, -1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">-</button>
+                                <span class="qty-val" data-name="frozen-ui" style="color:#fff;font-weight:bold;min-width:12px;text-align:center;font-size:0.9rem">0</span>
+                                <button onclick="addDrink('Frozen', 'sabor-frozen', 2.25, 1, event)" style="pointer-events:auto;background:#000;color:#fff;border:1px solid rgba(255,255,255,0.2);width:24px;height:24px;border-radius:50%;cursor:pointer;display:flex;align-items:center;justify-content:center;font-weight:bold">+</button>
+                            </div>
+                        </div>
+                        <div class="menu-card-content">
+                            <h4>Frozen</h4>
+                            <p class="price">$2.25</p>
+                        </div>
+                        <select id="sabor-frozen" onchange="updateCardQtyUI()" class="premium-select">
+                                <option value="Mora">Mora</option>
+                                <option value="Piña">Piña</option>
+                                <option value="Melón">Melón</option>
+                                <option value="Frutilla">Frutilla</option>
+                                <option value="Maracuyá">Maracuyá</option>
+                                <option value="Naranjilla">Naranjilla</option>
+                        </select>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </section>
+    
+    
+    
+    <!-- Sucursales Section -->
+    <section class="sucursales" id="sucursales">
+        <div class="section-header">
+            <h2 class="section-title">Nuestras <span>Sucursales</span></h2>
+            <p class="section-subtitle">Selecciona un local para ver su ubicación exacta.</p>
+        </div>
+        
+        <div class="tabs-container">
+            <div class="tabs-header" style="display:flex; overflow-x:auto; white-space:nowrap; gap:10px; padding-bottom:10px; margin-bottom: 1rem;">
+                <button class="tab-btn active" onclick="openTab('portoviejo', event)">Portoviejo</button>
+                <button class="tab-btn" onclick="openTab('flavio', event)">Flavio Reyes</button>
+                <button class="tab-btn" onclick="openTab('altagracia', event)">Altagracia</button>
+                <button class="tab-btn" onclick="openTab('aurora', event)">La Aurora</button>
+                <button class="tab-btn" onclick="openTab('jocay', event)">Jocay</button>
+                <button class="tab-btn" onclick="openTab('express', event)">Express</button>
+                <button class="tab-btn" onclick="openTab('tarqui', event)">Tarqui</button>
+            </div>
+            
+            <!-- Portoviejo -->
+            <div class="tab-content active" id="portoviejo">
+                <div class="sucursal-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:0.5rem">
+                        <h3 style="margin:0">Portoviejo</h3>
+                        <span id="status-portoviejo" style="font-size:0.85rem;font-weight:700;padding:5px 14px;border-radius:20px">...</span>
+                    </div>
+                    <p><i class="fa-solid fa-location-dot"></i> Av. Manabí y Callejón Robles</p>
+                    <p><i class="fa-solid fa-clock"></i> L/M/V/S 15:00–23:00 | J 15:00–22:00 | D 15:00–01:00 | Martes cerrado</p>
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Anthony+Burger+Portoviejo+Manabi&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Flavio Reyes -->
+            <div class="tab-content" id="flavio">
+                <div class="sucursal-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:0.5rem">
+                        <h3 style="margin:0">Manta - Flavio Reyes</h3>
+                        <span id="status-flavio" style="font-size:0.85rem;font-weight:700;padding:5px 14px;border-radius:20px">...</span>
+                    </div>
+                    <p><i class="fa-solid fa-location-dot"></i> Av. Flavio Reyes</p>
+                    <p><i class="fa-solid fa-clock"></i> L/M 16:30–00:30 | Mié 16:00–00:30 | J/V/S/D 15:30–00:30</p>
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Anthony+Burger+Flavio+Reyes+Manta&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Altagracia -->
+            <div class="tab-content" id="altagracia">
+                <div class="sucursal-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:0.5rem">
+                        <h3 style="margin:0">Manta - Altagracia</h3>
+                        <span id="status-altagracia" style="font-size:0.85rem;font-weight:700;padding:5px 14px;border-radius:20px">...</span>
+                    </div>
+                    <p><i class="fa-solid fa-location-dot"></i> Barrio Altagracia</p>
+                    <p><i class="fa-solid fa-clock"></i> L–J 15:00–23:30 | V/S/D 14:00–23:30</p>
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Anthony+Burger+Altagracia+Manta&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- La Aurora -->
+            <div class="tab-content" id="aurora">
+                <div class="sucursal-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:0.5rem">
+                        <h3 style="margin:0">Manta - La Aurora</h3>
+                        <span id="status-aurora" style="font-size:0.85rem;font-weight:700;padding:5px 14px;border-radius:20px">...</span>
+                    </div>
+                    <p><i class="fa-solid fa-location-dot"></i> Calle 9 de octubre, av. Interbarrial</p>
+                    <p><i class="fa-solid fa-clock"></i> L–J 15:30–23:30 | V/S/D 14:30–23:30</p>
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Anthony+Burger+Aurora+Manta&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Jocay -->
+            <div class="tab-content" id="jocay">
+                <div class="sucursal-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:0.5rem">
+                        <h3 style="margin:0">Manta - Jocay</h3>
+                        <span id="status-jocay" style="font-size:0.85rem;font-weight:700;padding:5px 14px;border-radius:20px">...</span>
+                    </div>
+                    <p><i class="fa-solid fa-location-dot"></i> J5 y J12</p>
+                    <p><i class="fa-solid fa-clock"></i> L–J 15:30–23:30 | V/S/D 14:30–23:30</p>
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Anthony+Burger+Jocay+Manta&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Express -->
+            <div class="tab-content" id="express">
+                <div class="sucursal-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:0.5rem">
+                        <h3 style="margin:0">Manta - Express</h3>
+                        <span id="status-express" style="font-size:0.85rem;font-weight:700;padding:5px 14px;border-radius:20px">...</span>
+                    </div>
+                    <p><i class="fa-solid fa-location-dot"></i> Calle 108, S/N y Avenida 108</p>
+                    <p><i class="fa-solid fa-clock"></i> L/Mié/V/S/D 16:00–00:30 | Jue 15:30–00:30 | Martes cerrado</p>
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Anthony+Burguer+Express,Manta&t=&z=17&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tarqui -->
+            <div class="tab-content" id="tarqui">
+                <div class="sucursal-card">
+                    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:0.5rem">
+                        <h3 style="margin:0">Manta - Tarqui</h3>
+                        <span id="status-tarqui" style="font-size:0.85rem;font-weight:700;padding:5px 14px;border-radius:20px">...</span>
+                    </div>
+                    <p><i class="fa-solid fa-location-dot"></i> Manta - Tarqui</p>
+                    <p><i class="fa-solid fa-clock"></i> Consultar horarios</p>
+                    <div class="map-container">
+                        <iframe src="https://maps.google.com/maps?q=Anthony+Burger+Tarqui+Manta&t=&z=16&ie=UTF8&iwloc=&output=embed" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // ====== TAB SYSTEM ======
+        function openTab(tabId, event) {
+            document.querySelectorAll('.tab-content').forEach(tab => tab.classList.remove('active'));
+            document.querySelectorAll('.tab-btn').forEach(btn => btn.classList.remove('active'));
+            document.getElementById(tabId).classList.add('active');
+            if (event && event.currentTarget) {
+                event.currentTarget.classList.add('active');
+            } else {
+                document.querySelectorAll('.tab-btn').forEach(btn => {
+                    if (btn.getAttribute('onclick').includes(tabId)) btn.classList.add('active');
+                });
+            }
+            updateStatusBadge();
+        }
+
+        // ====== GEOLOCATION ======
+        const branches = [
+            { id: 'portoviejo', lat: -1.0545, lng: -80.4544, name: 'Portoviejo' },
+            { id: 'flavio',     lat: -0.9482, lng: -80.7303, name: 'Flavio Reyes' },
+            { id: 'altagracia', lat: -0.9599, lng: -80.7076, name: 'Altagracia' },
+            { id: 'aurora',     lat: -0.9502, lng: -80.7208, name: 'La Aurora' },
+            { id: 'jocay',      lat: -0.9634, lng: -80.7188, name: 'Jocay' },
+            { id: 'express',    lat: -0.9609566, lng: -80.7413548, name: 'Express' },
+            { id: 'tarqui',     lat: -0.9450, lng: -80.7050, name: 'Tarqui' }
+        ];
+        function haversine(lat1,lon1,lat2,lon2){var R=6371,dL=(lat2-lat1)*(Math.PI/180),dO=(lon2-lon1)*(Math.PI/180),a=Math.sin(dL/2)*Math.sin(dL/2)+Math.cos(lat1*(Math.PI/180))*Math.cos(lat2*(Math.PI/180))*Math.sin(dO/2)*Math.sin(dO/2);return R*2*Math.atan2(Math.sqrt(a),Math.sqrt(1-a));}
+        function detectNearestBranch() {
+            if (!navigator.geolocation) return;
+            navigator.geolocation.getCurrentPosition(pos => {
+                let nearest = branches[0], minD = haversine(pos.coords.latitude, pos.coords.longitude, nearest.lat, nearest.lng);
+                branches.slice(1).forEach(b => { let d = haversine(pos.coords.latitude, pos.coords.longitude, b.lat, b.lng); if (d < minD) { minD = d; nearest = b; } });
+                openTab(nearest.id, null);
+                const sub = document.querySelector('.sucursales .section-subtitle');
+                if (sub) { sub.innerHTML = `📍 Sucursal más cercana: <strong>${nearest.name}</strong> (${minD.toFixed(1)} km)`; sub.style.color = 'var(--primary)'; }
+            }, () => {});
+        }
+
+        // ====== WHATSAPP CATALOG ======
+        function openWhatsAppCatalog() {
+            const id = (document.querySelector('.tab-content.active') || {}).id || 'portoviejo';
+            const urls = { portoviejo: 'https://www.whatsapp.com/catalog/593998151836', flavio: 'https://wa.me/c/593963428580', altagracia: 'https://wa.me/c/593963473205', aurora: 'https://wa.me/c/593964173906', jocay: 'https://wa.me/c/593980796395', express: 'https://wa.me/c/593993566336', tarqui: 'https://wa.me/c/593981529377' };
+            window.open(urls[id] || urls.portoviejo, '_blank');
+        }
+
+        // ====== CART STATE ======
+        let cartItemsData = {};
+        try {
+            const savedTime = localStorage.getItem('anthonyCartTime');
+            const now = Date.now();
+            if (savedTime && (now - parseInt(savedTime) > 5 * 60 * 60 * 1000)) {
+                localStorage.removeItem('anthonyCart');
+                localStorage.removeItem('anthonyCartMeta');
+                localStorage.removeItem('anthonyCartTime');
+            } else {
+                const savedCart = localStorage.getItem('anthonyCart');
+                if (savedCart) {
+                    cartItemsData = JSON.parse(savedCart) || {};
+                }
+            }
+        } catch (e) {
+            console.warn("No se pudo cargar el carrito localmente", e);
+        }
+
+        function saveCart() {
+            try {
+                localStorage.setItem('anthonyCart', JSON.stringify(cartItemsData));
+                const notes = document.getElementById('cartNotes').value;
+                const extras = Array.from(document.querySelectorAll('.cart-extra-cb:checked')).map(cb => cb.dataset.name);
+                localStorage.setItem('anthonyCartMeta', JSON.stringify({ notes, extras }));
+                localStorage.setItem('anthonyCartTime', Date.now().toString());
+            } catch (e) {
+                console.warn("No se pudo guardar el carrito", e);
+            }
+        }
+
+        function loadCartMeta() {
+            try {
+                const meta = JSON.parse(localStorage.getItem('anthonyCartMeta'));
+                if (meta) {
+                    if (meta.notes) document.getElementById('cartNotes').value = meta.notes;
+                    if (meta.extras) {
+                        document.querySelectorAll('.cart-extra-cb').forEach(cb => {
+                            if (meta.extras.includes(cb.dataset.name)) cb.checked = true;
+                        });
+                    }
+                }
+            } catch (e) {}
+        }
+
+        function getQty(name) {
+            return cartItemsData[name] ? cartItemsData[name].quantity : 0;
+        }
+
+        function updateCardQtyUI() {
+            document.querySelectorAll('.qty-val').forEach(el => {
+                const name = el.dataset.name;
+                let qty = 0;
+                
+                if (name === 'batidos-ui') {
+                    const sabor = document.getElementById('sabor-batido');
+                    if (sabor) qty = getQty('Batido 12 Oz - ' + sabor.value);
+                } else if (name === 'jugos-ui') {
+                    const sabor = document.getElementById('sabor-jugo');
+                    if (sabor) qty = getQty('Jugos - ' + sabor.value);
+                } else if (name === 'frozen-ui') {
+                    const sabor = document.getElementById('sabor-frozen');
+                    if (sabor) qty = getQty('Frozen - ' + sabor.value);
+                } else {
+                    qty = getQty(name);
+                }
+                
+                el.textContent = qty;
+                const container = el.parentElement;
+                if (qty > 0) {
+                    container.style.opacity = '1';
+                } else {
+                    container.style.opacity = ''; // Reverts to CSS hover rule
+                }
+            });
+        }
+        
+        function addDrink(prefix, selectId, price, delta, event) {
+            if (event && event.target) {
+                const tag = event.target.tagName.toLowerCase();
+                if (tag === 'select' || tag === 'option') return;
+            }
+            const sabor = document.getElementById(selectId).value;
+            changeQty(prefix + ' - ' + sabor, price, delta, event);
+        }
+
+        function changeQty(name, price, delta, event) {
+            if (event) {
+                event.stopPropagation();
+                event.preventDefault();
+            }
+            
+            if (!cartItemsData[name]) {
+                cartItemsData[name] = { price: parseFloat(price), quantity: 0 };
+            }
+            
+            const currentQty = cartItemsData[name].quantity;
+            if (currentQty + delta >= 0) {
+                cartItemsData[name].quantity += delta;
+            }
+            
+            if (cartItemsData[name].quantity === 0) {
+                delete cartItemsData[name];
+            }
+            
+            updateCardQtyUI();
+            renderCart();
+            saveCart();
+        }
+
+        // ====== CART UI ======
+        function renderCart() {
+            const list = document.getElementById('cartItems');
+            const badge = document.getElementById('cartBadge');
+            let sum = 0;
+            let itemCount = 0;
+            list.innerHTML = '';
+            
+            const keys = Object.keys(cartItemsData);
+            if (keys.length === 0) {
+                list.innerHTML = '<p style="color:#888;text-align:center;padding:2rem">Tu carrito está vacío 🛒</p>';
+            } else {
+                keys.forEach(name => {
+                    const item = cartItemsData[name];
+                    const itemTotal = item.price * item.quantity;
+                    sum += itemTotal;
+                    itemCount += item.quantity;
+                    
+                    list.innerHTML += `<div style="display:flex;justify-content:space-between;align-items:center;padding:12px 0;border-bottom:1px solid rgba(255,255,255,0.07)">
+                        <div style="flex:1">
+                            <strong style="color:#fff"><span style="color:var(--accent)">${item.quantity}x</span> ${name}</strong>
+                            <p style="color:var(--accent);font-weight:700;margin:4px 0 0">$${itemTotal.toFixed(2)}</p>
+                        </div>
+                        <div style="display:flex;align-items:center;gap:10px">
+                            <button onclick="changeQty('${name}', ${item.price}, -1)" style="background:#000;color:#fff;border:none;width:28px;height:28px;border-radius:50%;cursor:pointer">-</button>
+                            <button onclick="changeQty('${name}', ${item.price}, 1)" style="background:#000;color:#fff;border:none;width:28px;height:28px;border-radius:50%;cursor:pointer">+</button>
+                        </div>
+                    </div>`;
+                });
+            }
+            
+            // Calculate extras
+            let extrasTotal = 0;
+            document.querySelectorAll('.cart-extra-cb:checked').forEach(cb => {
+                extrasTotal += parseFloat(cb.dataset.price);
+            });
+            
+            sum += extrasTotal;
+            document.getElementById('cartTotal').textContent = sum.toFixed(2);
+            badge.textContent = itemCount;
+            badge.style.display = itemCount > 0 ? 'flex' : 'none';
+            saveCart();
+        }
+
+        function openCart()  { document.getElementById('cartDrawer').style.right = '0'; }
+        function closeCart() { document.getElementById('cartDrawer').style.right = '-420px'; }
+
+        // ====== CHECKOUT ======
+        function checkout() {
+            const keys = Object.keys(cartItemsData);
+            if (keys.length === 0) { alert('Tu carrito está vacío.'); return; }
+            
+            const id = (document.querySelector('.tab-content.active') || {}).id || 'portoviejo';
+            const phones = { portoviejo: '593998151836', flavio: '593963428580', altagracia: '593963473205', aurora: '593964173906', jocay: '593980796395', express: '593993566336', tarqui: '593981529377' };
+            const names  = { portoviejo: 'Portoviejo', flavio: 'Flavio Reyes', altagracia: 'Altagracia', aurora: 'La Aurora', jocay: 'Jocay', express: 'Express', tarqui: 'Tarqui' };
+            
+            const ec = new Date(new Date().toLocaleString('en-US',{timeZone:'America/Guayaquil'}));
+            const d = ec.getDay(), t = ec.getHours() + ec.getMinutes()/60;
+            
+            if (!isOpen(id, d, t)) {
+                alert(`Lo sentimos, la sucursal de ${names[id]} se encuentra CERRADA en este momento.\n\nPor favor, verifica nuestros horarios de atención o selecciona una sucursal distinta.`);
+                return;
+            }
+            
+            let total = 0, msg = `🍔 *PEDIDO ANTHONY BURGER*\n🏬 Sucursal: *${names[id]}*\n\n`;
+            
+            keys.forEach(name => {
+                const item = cartItemsData[name];
+                const itemTotal = item.price * item.quantity;
+                total += itemTotal;
+                msg += `*${item.quantity}x ${name}* — $${itemTotal.toFixed(2)}\n`;
+            });
+            
+            let extrasTotal = 0;
+            const extrasChecked = document.querySelectorAll('.cart-extra-cb:checked');
+            if (extrasChecked.length > 0) {
+                msg += '\n✨ *Adicionales:*\n';
+                extrasChecked.forEach(cb => {
+                    const price = parseFloat(cb.dataset.price);
+                    extrasTotal += price;
+                    msg += `   ➕ ${cb.dataset.name} (+$${price.toFixed(2)})\n`;
+                });
+            }
+            
+            const notes = document.getElementById('cartNotes').value.trim();
+            if (notes) {
+                msg += `\nðŸ“ *Notas del Pedido:*\n   ${notes}\n`;
+            }
+            
+            total += extrasTotal;
+            msg += `\nðŸ’° *TOTAL: $${total.toFixed(2)} + delivery*\n\nPor favor confirmar el pedido. Â¡Gracias! ðŸ™`;
+            window.open(`https://wa.me/${phones[id]}?text=${encodeURIComponent(msg)}`, '_blank');
+        }
+
+        // ====== OPEN/CLOSED BADGES ======
+        function isOpen(id, d, t) {
+            if (id === 'portoviejo') { if(d===2) return false; if(d===0) return t>=15||t<1; if(d===4) return t>=15&&t<22; return t>=15&&t<23; }
+            if (id === 'altagracia') { return (d>=1&&d<=4) ? t>=15&&t<23.5 : t>=14&&t<23.5; }
+            if (id === 'flavio')     { if(d===1||d===2) return t>=16.5||t<0.5; if(d===3) return t>=16||t<0.5; return t>=15.5||t<0.5; }
+            if (id === 'jocay' || id === 'aurora') { return (d>=1&&d<=4) ? t>=15.5&&t<23.5 : t>=14.5&&t<23.5; }
+            if (id === 'express')    { if(d===2) return false; if(d===4) return t>=15.5||t<0.5; return t>=16||t<0.5; }
+            return (d>=1&&d<=3) ? t>=16||t<0.5 : t>=15||t<0.5; // Tarqui y por defecto
+        }
+        function setBadge(id, open) {
+            const el = document.getElementById('status-'+id);
+            if (!el) return;
+            el.textContent = open ? '● ABIERTO' : '● CERRADO';
+            el.style.color = open ? 'var(--premium-green)' : '#ef4444';
+            el.style.background = open ? 'rgba(16,185,129,0.12)' : 'rgba(239,68,68,0.12)';
+            el.style.border = open ? '1px solid rgba(16,185,129,0.35)' : '1px solid rgba(239,68,68,0.35)';
+        }
+        function updateStatusBadge() {
+            const ec = new Date(new Date().toLocaleString('en-US',{timeZone:'America/Guayaquil'}));
+            const d = ec.getDay(), t = ec.getHours() + ec.getMinutes()/60;
+            ['portoviejo','flavio','altagracia','aurora','jocay','express','tarqui'].forEach(id => setBadge(id, isOpen(id,d,t)));
+            const activeId = (document.querySelector('.tab-content.active')||{}).id||'portoviejo';
+            const open = isOpen(activeId, d, t);
+            const nb = document.getElementById('nav-status-badge');
+            if (nb) { nb.textContent = open?'● ABIERTO':'● CERRADO'; nb.style.color=open?'var(--premium-green)':'#ef4444'; nb.style.background=open?'rgba(16,185,129,0.1)':'rgba(239,68,68,0.1)'; nb.style.border=open?'1px solid rgba(16,185,129,0.3)':'1px solid rgba(239,68,68,0.3)'; }
+            
+            const menuSec = document.getElementById('menu');
+            if (menuSec) {
+                if (open) menuSec.classList.remove('closed-mode');
+                else menuSec.classList.add('closed-mode');
+            }
+        }
+
+        // ====== INIT ======
+        // Initialize cart from localStorage on page load
+        loadCartMeta();
+        updateCardQtyUI();
+        
+        function updateFooterBranch() {
+            const select = document.getElementById('footer-branch-select');
+            const details = document.getElementById('footer-branch-details');
+            if (!select || !details) return;
+            
+            const branchData = {
+                portoviejo: '<li><i class="fa-solid fa-location-dot"></i> <strong>Portoviejo:</strong> Av. Manabí y Callejón Robles</li><li style="margin-top: 10px; margin-bottom: 5px;"><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> 099 815 1836</li>',
+                flavio: '<li><i class="fa-solid fa-location-dot"></i> <strong>Flavio Reyes:</strong> Av. Flavio Reyes</li><li style="margin-top: 10px; margin-bottom: 5px;"><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> 096 342 8580</li>',
+                altagracia: '<li><i class="fa-solid fa-location-dot"></i> <strong>Altagracia:</strong> Barrio Altagracia</li><li style="margin-top: 10px; margin-bottom: 5px;"><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> 096 347 3205</li>',
+                aurora: '<li><i class="fa-solid fa-location-dot"></i> <strong>La Aurora:</strong> Calle 9 de octubre, av. Interbarrial</li><li style="margin-top: 10px; margin-bottom: 5px;"><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> 096 417 3906</li>',
+                jocay: '<li><i class="fa-solid fa-location-dot"></i> <strong>Jocay:</strong> J5 y J12</li><li style="margin-top: 10px; margin-bottom: 5px;"><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> 098 079 6395</li>',
+                express: '<li><i class="fa-solid fa-location-dot"></i> <strong>Express:</strong> Calle 108, S/N y Avenida 108</li><li style="margin-top: 10px; margin-bottom: 5px;"><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> 099 356 6336</li>',
+                tarqui: '<li><i class="fa-solid fa-location-dot"></i> <strong>Tarqui:</strong> Consultar ubicación</li><li style="margin-top: 10px; margin-bottom: 5px;"><i class="fa-brands fa-whatsapp"></i> <strong>WhatsApp:</strong> 098 152 9377</li>'
+            };
+            
+            details.innerHTML = branchData[select.value];
+        }
+
+        // Initialize footer branch on load
+        document.addEventListener('DOMContentLoaded', updateFooterBranch);
+        
+        document.addEventListener('DOMContentLoaded', () => {
+            renderCart();
+            updateStatusBadge();
+            setInterval(updateStatusBadge, 60000);
+            detectNearestBranch();
+        });
+    </script>
+
+    <!-- Quiénes Somos Section -->
+    <section class="about" id="nosotros" style="padding: 5rem 1.5rem; max-width: 1200px; margin: 0 auto;">
+        <div class="section-header">
+            <h2 class="section-title">Quiénes <span>Somos</span></h2>
+            <p class="section-subtitle">El auténtico sabor que nació en nuestra tierra.</p>
+        </div>
+        <div class="glass-panel" style="display: flex; flex-wrap: wrap; gap: 3rem; text-align: left; margin-top: 2rem; align-items: center; padding: 3rem;">
+            <div style="flex: 1; min-width: 300px;">
+                <h3 style="color: var(--accent); margin-bottom: 1rem; font-size: 1.8rem;">Nuestra Historia</h3>
+                <p style="margin-bottom: 1.2rem; color: var(--text-main); font-size: 1.05rem; line-height: 1.7;">En <strong>Anthony Burger</strong> no hacemos simplemente "comida rápida". Somos un punto de encuentro para las familias y amigos que buscan una experiencia de <em>sabor real</em>. Nuestro sazón nació en esta tierra, celebrando la cultura y el espíritu vibrante del puerto mantense.</p>
+                <p style="margin-bottom: 1.2rem; color: var(--text-main); font-size: 1.05rem; line-height: 1.7;">Nuestras hamburguesas son 100% artesanales: nos enorgullece moler y sazonar nuestra propia carne fresca todos los días, garantizando ese toque brutal y casero que nos ha convertido en los favoritos de la ciudad.</p>
+                <p style="color: var(--text-muted); font-size: 0.95rem;"><i class="fa-solid fa-location-dot" style="color: var(--primary);"></i> Con 7 ubicaciones a tu disposición, siempre estamos listos para atenderte con la mejor vibra.</p>
+            </div>
+            <div style="flex: 1; min-width: 300px; text-align: center;">
+                <img src="assets/logo.jpg" alt="Logo de Anthony Burger" class="about-logo">
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Gallery Section -->
+    <section class="gallery" id="galeria">
+        <div class="section-header">
+            <h2 class="section-title">En nuestras <span>redes</span></h2>
+            <p style="color: var(--text-muted); margin-bottom: 3rem;">Síguenos para enterarte de todas las promociones.</p>
+        </div>
+        
+        <style>
+.social-card { background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.05); border-radius: 15px; padding: 2rem; transition: transform 0.3s cubic-bezier(0.4,0,0.2,1), box-shadow 0.3s, border-color 0.3s; flex: 1; min-width: 250px; max-width: 300px; text-align: center; color: white; text-decoration: none; display: block; box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+.social-card:hover { transform: translateY(-10px) scale(1.03); box-shadow: 0 20px 40px rgba(0,0,0,0.5); border-color: var(--primary); }
+.social-card img { width: 100%; height: auto; border-radius: 8px; border: 2px solid rgba(255,255,255,0.1); margin-bottom: 1rem; object-fit: cover; transition: transform 0.3s; }
+.social-card:hover img { transform: scale(1.1); }
+</style>
+        <div class="gallery-container" style="display: flex; gap: 2rem; justify-content: center; flex-wrap: wrap; margin-bottom: 2rem;">
+            <a href="https://www.instagram.com/anthonyburguer/?hl=es" target="_blank" class="social-card">
+                <img src="assets/Perfil de instagram.png" alt="Instagram">
+                <h3 style="margin:0; font-size: 1.3rem;">Instagram</h3>
+            </a>
+            <a href="https://www.facebook.com/anthonyburguer108" target="_blank" class="social-card">
+                <img src="assets/Perfil de Facebook.png" alt="Facebook">
+                <h3 style="margin:0; font-size: 1.3rem;">Facebook</h3>
+            </a>
+            <a href="https://www.tiktok.com/@anthony.burguer" target="_blank" class="social-card">
+                <img src="assets/Perfil de tiktok.png" alt="TikTok">
+                <h3 style="margin:0; font-size: 1.3rem;">TikTok</h3>
+            </a>
+        </div>
+    </section>
+
+    <!-- ReseÃ±as -->
+    <section class="reviews" id="resenas" style="overflow: hidden;">
+        <div class="section-header">
+            <h2 class="section-title">Lo que dicen nuestros <span>Clientes</span></h2>
+            <div class="rating-overall">
+                <span class="rating-number">4.8</span>
+                <div class="rating-stars">
+                    <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star-half-stroke"></i>
+                </div>
+            </div>
+        </div>
+        
+        <div class="marquee-wrapper">
+            <div class="marquee">
+                <div class="marquee-content">
+                    <img src="assets/Opinion 1.png" alt="Opinión 1" class="opinion-img">
+                    <img src="assets/Opinion 2.png" alt="Opinión 2" class="opinion-img">
+                    <img src="assets/Opinion 3.png" alt="Opinión 3" class="opinion-img">
+                    <img src="assets/Opinion 4.png" alt="Opinión 4" class="opinion-img">
+                    <img src="assets/Opinion 5.png" alt="Opinión 5" class="opinion-img">
+                    <img src="assets/Opinion 6.png" alt="Opinión 6" class="opinion-img">
+                </div>
+                <!-- Duplicate for seamless scroll -->
+                <div class="marquee-content">
+                    <img src="assets/Opinion 1.png" alt="Opinión 1" class="opinion-img">
+                    <img src="assets/Opinion 2.png" alt="Opinión 2" class="opinion-img">
+                    <img src="assets/Opinion 3.png" alt="Opinión 3" class="opinion-img">
+                    <img src="assets/Opinion 4.png" alt="Opinión 4" class="opinion-img">
+                    <img src="assets/Opinion 5.png" alt="Opinión 5" class="opinion-img">
+                    <img src="assets/Opinion 6.png" alt="Opinión 6" class="opinion-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="ubicacion">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <a href="#" class="logo footer-logo">
+                    <img src="assets/logo.jpg" alt="Anthony Burger Logo" class="footer-logo-img">
+                </a>
+                <p class="footer-desc">La mejor comida rápida de Manabí. Sabor inigualable y atención hasta la madrugada.</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/anthonyburguer108" target="_blank"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="https://www.instagram.com/anthonyburguer/?hl=es" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@anthony.burguer" target="_blank"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="javascript:openWhatsAppCatalog()"><i class="fa-brands fa-whatsapp"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-col contact-col">
+                <h3>Nuestras Sucursales</h3>
+                
+                <select id="footer-branch-select" class="premium-select" onchange="updateFooterBranch()">
+                    <option value="portoviejo">Portoviejo</option>
+                    <option value="flavio">Flavio Reyes (Manta)</option>
+                    <option value="altagracia">Altagracia (Manta)</option>
+                    <option value="aurora">La Aurora (Manta)</option>
+                    <option value="jocay">Jocay (Manta)</option>
+                    <option value="express">Express (Manta)</option>
+                    <option value="tarqui">Tarqui (Manta)</option>
+                </select>
+                
+                <ul class="contact-list" id="footer-branch-details" style="margin-top: 15px;">
+                    <!-- JavaScript injected -->
+                </ul>
+            </div>
+            
+            <div class="footer-col">
+                <div class="anthony-logo-container" style="font-size: 1.4rem; margin-bottom: 1rem;">
+                    <div class="anthony-word"><div class="logo-a" style="display:inline-block;position:relative;color:inherit;text-shadow:inherit;">A<i class="fa-solid fa-star logo-star"></i></div>NTHONY</div>
+                    <div class="burguer-word">BURGUER</div>
+                </div>
+                <p style="color:var(--text-muted);font-size:0.9rem;margin-top:1rem">El auténtico sabor mantense en cada mordisco.</p>
+                <div class="delivery-apps">
+                    <a href="https://www.pedidosya.com.ec/restaurantes/portoviejo/anthony-burger-portoviejo-22b98231-9f38-42cd-9748-f81363d6afc3-menu" class="app-btn pedidosya" target="_blank">PedidosYa</a>
+                    <a href="https://www.rappi.com.ec/portoviejo/restaurantes/delivery/16763-anthony-burguer-ec" class="app-btn rappi" target="_blank">Rappi</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <p>&copy; 2026 Anthony Burger. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- ===== CART DRAWER ===== -->
+    <div id="cartDrawer" style="position:fixed;top:0;right:-420px;width:400px;max-width:100vw;height:100%;background:#0f0f0f;border-left:1px solid rgba(255,165,0,0.3);z-index:2000;display:flex;flex-direction:column;transition:right 0.35s ease;box-shadow:-10px 0 40px rgba(0,0,0,0.6)">
+        <div style="display:flex;justify-content:space-between;align-items:center;padding:1.5rem;border-bottom:1px solid rgba(255,255,255,0.08)">
+            <h3 style="color:var(--accent);margin:0">🛒 Tu Pedido</h3>
+            <button onclick="closeCart()" style="background:none;border:none;color:white;font-size:1.4rem;cursor:pointer">✖</button>
+        </div>
+        
+        <div style="flex:1;overflow-y:auto;padding:1.5rem">
+            <div id="cartItems"></div>
+            
+            <!-- Global Extras & Notes -->
+            <div style="margin-top:2rem;padding-top:1.5rem;border-top:1px solid rgba(255,255,255,0.08)">
+                <h4 style="color:var(--accent);margin-bottom:12px;font-size:1rem">✨ Adicionales para la orden</h4>
+                <div style="display:grid;grid-template-columns:1fr;gap:10px;font-size:0.9rem;margin-bottom:1.5rem">
+                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" class="cart-extra-cb" data-name="Huevo" data-price="1.00" onchange="renderCart()"> Huevo (+$1.00)</label>
+                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" class="cart-extra-cb" data-name="Tocino" data-price="1.00" onchange="renderCart()"> Tocino (+$1.00)</label>
+                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" class="cart-extra-cb" data-name="Queso Cheddar" data-price="1.00" onchange="renderCart()"> Queso Cheddar (+$1.00)</label>
+                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" class="cart-extra-cb" data-name="Queso Mozzarella" data-price="1.00" onchange="renderCart()"> Queso Mozzarella (+$1.00)</label>
+                    <label style="display:flex;align-items:center;gap:8px;cursor:pointer"><input type="checkbox" class="cart-extra-cb" data-name="Papas Extra" data-price="1.50" onchange="renderCart()"> Porción Extra de Papas (+$1.50)</label>
+                </div>
+
+                <h4 style="color:var(--accent);margin-bottom:12px;font-size:1rem">📝 Notas Generales</h4>
+                <textarea id="cartNotes" oninput="saveCart()" placeholder="Ej: Las hamburguesas sin cebolla..." style="width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.15);color:white;padding:0.75rem;border-radius:10px;font-family:inherit;font-size:0.9rem;resize:vertical;min-height:70px;box-sizing:border-box"></textarea>
+            </div>
+        </div>
+        
+        <div style="padding:1.5rem;border-top:1px solid rgba(255,255,255,0.08);background:rgba(0,0,0,0.3)">
+            <div style="display:flex;justify-content:space-between;font-size:1.2rem;font-weight:700;margin-bottom:1rem">
+                <span>Total a pagar:</span>
+                <span style="color:var(--primary)">$<span id="cartTotal">0.00</span> <span style="font-size:0.8rem;color:var(--text-muted)">+ delivery</span></span>
+            </div>
+            <button onclick="checkout()" style="width:100%;background:linear-gradient(135deg,#25d366,#128c7e);border:none;color:white;padding:15px;border-radius:14px;font-size:1.1rem;font-weight:700;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;box-shadow:0 4px 20px rgba(37,211,102,0.4)">
+                <i class="fa-brands fa-whatsapp" style="font-size:1.3rem"></i> Ir a pagar
+            </button>
+        </div>
+    </div>
+
+    <!-- ===== FLOATING CART BUTTON ===== -->
+    <button onclick="openCart()" style="position:fixed;bottom:30px;right:30px;width:62px;height:62px;background:linear-gradient(135deg,var(--primary),var(--primary-hover));border:none;border-radius:50%;color:white;font-size:1.5rem;cursor:pointer;box-shadow:0 4px 25px rgba(217,4,41,0.5);z-index:1500;display:flex;align-items:center;justify-content:center;transition:transform 0.2s" onmouseover="this.style.transform='scale(1.1)'" onmouseout="this.style.transform='scale(1)'">
+        <i class="fa-solid fa-cart-shopping"></i>
+        <span id="cartBadge" style="display:none;position:absolute;top:-5px;right:-5px;background:#ff4444;color:white;width:22px;height:22px;border-radius:50%;font-size:0.75rem;font-weight:700;align-items:center;justify-content:center;border:2px solid #0f0f0f">0</span>
+    </button>
+
+    <!-- Google Maps Platform API (Places API New) -->
+    <!-- IMPORTANTE: Reemplaza TU_API_KEY_AQUI con tu clave real de Google Maps -->
+    <script>
+        (g=>{var h,a,k,p="The Google Maps JavaScript API",c="google",l="importLibrary",q="__ib__",m=document,b=window;b=b[c]||(b[c]={});var d=b.maps||(b.maps={}),r=new Set,e=new URLSearchParams,u=()=>h||(h=new Promise(async(f,n)=>{await (a=m.createElement("script"));e.set("libraries",[...r]+"");for(k in g)e.set(k.replace(/[A-Z]/g,t=>"_"+t[0].toLowerCase()),g[k]);e.set("callback",c+".maps."+q);a.src=`https://maps.${c}apis.com/maps/api/js?`+e;d[q]=f;a.onerror=()=>h=n(Error(p+" could not load."));a.nonce=m.querySelector("script[nonce]")?.nonce||"";m.head.append(a)}));d[l]?console.warn(p+" only loads once. Ignoring:",g):d[l]=(f,...n)=>r.add(f)&&u().then(()=>d[l](f,...n))})({
+            key: "TU_API_KEY_AQUI", // <--- INSERTA TU CLAVE AQUÃ
+            v: "weekly",
+            solution_channel: "GMP_git_agentskills_v1" // Attribution tracking
+        });
+    </script>
+    
+    <!-- GSAP Libraries -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    
+    <!-- Custom JS -->
+    <script src="main.js"></script>
+</body>
+</html>
